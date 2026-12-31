@@ -4,8 +4,14 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pebry--andrian-0A66C2?style=for-the-badge&labelColor=0B1026)](https://www.linkedin.com/in/pebry-andrian-/)
-[![Email](https://img.shields.io/badge/Email-febryandrianjr%40gmail.com-EA4335?style=for-the-badge&labelColor=0B1026&logo=gmail&logoColor=white)](mailto:febryandrianjr@gmail.com)
+<a href="https://www.linkedin.com/in/pebry-andrian-/" title="LinkedIn — pebry-andrian-"><img src="assets/icon-linkedin.svg" alt="LinkedIn" width="48" height="48" /></a>
+<a href="https://www.instagram.com/pebryandriann/" title="Instagram — @pebryandriann"><img src="assets/icon-instagram.svg" alt="Instagram" width="48" height="48" /></a>
+<a href="mailto:febryandrianjr@gmail.com" title="Email — febryandrianjr@gmail.com"><img src="assets/icon-email.svg" alt="Email" width="48" height="48" /></a>
+
+</div>
+
+<div align="center">
+
 ![Location](https://img.shields.io/badge/Bandung-Indonesia-0B1026?style=for-the-badge&logo=googlemaps&logoColor=FDE047)
 ![Education](https://img.shields.io/badge/Universitas-Pasundan-0B1026?style=for-the-badge&logo=googlescholar&logoColor=A78BFA)
 
