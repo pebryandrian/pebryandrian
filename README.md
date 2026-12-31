@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/pebry-andrian-/" title="LinkedIn — pebry-andrian-"><img src="assets/icon-linkedin.svg" alt="LinkedIn" width="48" height="48" /></a>
+<a href="https://www.linkedin.com/in/pebry-andrian-a69b3429a/" title="LinkedIn — pebry-andrian-a69b3429a"><img src="assets/icon-linkedin.svg" alt="LinkedIn" width="48" height="48" /></a>
 <a href="https://www.instagram.com/pebryandriann/" title="Instagram — @pebryandriann"><img src="assets/icon-instagram.svg" alt="Instagram" width="48" height="48" /></a>
 <a href="mailto:febryandrianjr@gmail.com" title="Email — febryandrianjr@gmail.com"><img src="assets/icon-email.svg" alt="Email" width="48" height="48" /></a>
 
