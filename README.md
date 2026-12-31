@@ -14,6 +14,8 @@
 
 ![Location](https://img.shields.io/badge/Bandung-Indonesia-0B1026?style=for-the-badge&logo=googlemaps&logoColor=FDE047)
 ![Education](https://img.shields.io/badge/Universitas-Pasundan-0B1026?style=for-the-badge&logo=googlescholar&logoColor=A78BFA)
+[![Website](https://img.shields.io/badge/pebryandrian.my.id-0B1026?style=for-the-badge&logo=googlechrome&logoColor=5EEAD4)](https://pebryandrian.my.id)
+[![CV](https://img.shields.io/badge/CV-PDF-0B1026?style=for-the-badge&logo=adobeacrobatreader&logoColor=F472B6)](https://pebryandrian.my.id/cv.pdf)
 
 </div>
 
